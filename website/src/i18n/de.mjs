@@ -63,13 +63,12 @@ export const de = {
     },
   },
   home: {
-    eyebrow: 'Desktop-App für Windows, macOS und Linux',
     title: 'Profiküchen planen. Im Grundriss, in den Ansichten und in 3D.',
     lead: 'Die kostenlose Desktop-App für Gastro- und Großküchen. Du zeichnest den Raum, stellst Geräte aus dem Katalog ein und siehst die Küche zugleich im bemaßten Grundriss, in vier Wandansichten und in 3D, mit allen Anschlusswerten.',
     download: 'Kostenlos herunterladen',
     example: 'Beispielküche ansehen',
     version: 'Version {v}',
-    facts: ['Open Source (MIT)', 'Ohne Konto, läuft auf deinem Computer', 'Deutsch und Englisch'],
+    facts: ['Windows, macOS und Linux', 'Open Source (MIT)', 'Ohne Konto, läuft auf deinem Computer', 'Deutsch und Englisch'],
     heroAlt: 'Kitchenplaner mit der Beispielküche „Restaurant Lindenhof“: Grundriss, Wandansichten und die Küche in 3D mit der Kochinsel.',
     audience: {
       title: 'Für wen',

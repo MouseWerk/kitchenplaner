@@ -61,13 +61,12 @@ export const en = {
     },
   },
   home: {
-    eyebrow: 'Desktop app for Windows, macOS and Linux',
     title: 'Plan commercial kitchens. In the floor plan, the elevations and 3D.',
     lead: 'The free desktop app for restaurant and commercial kitchens. Draw the room, place units from the catalog and see the kitchen at once in a dimensioned floor plan, four elevations and 3D, with every connection value.',
     download: 'Download for free',
     example: 'See the example kitchen',
     version: 'Version {v}',
-    facts: ['Open source (MIT)', 'No account, runs on your computer', 'English and German'],
+    facts: ['Windows, macOS and Linux', 'Open source (MIT)', 'No account, runs on your computer', 'English and German'],
     heroAlt: 'Kitchenplaner with the example kitchen “Restaurant Lindenhof”: floor plan, elevations and the kitchen in 3D with the cooking island.',
     audience: {
       title: 'Who it is for',

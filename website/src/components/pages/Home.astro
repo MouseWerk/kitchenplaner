@@ -54,7 +54,6 @@ const app = await softwareApplication(lang, d, {
   <section class="hero" aria-labelledby="hero-h">
     <div class="wrap hero-grid">
       <div class="hero-text">
-        <p class="eyebrow">{h.eyebrow}</p>
         <h1 id="hero-h">{h.title}</h1>
         <p class="lead">{h.lead}</p>
         <div class="buttons">
@@ -62,8 +61,6 @@ const app = await softwareApplication(lang, d, {
           <a class="btn btn-secondary" href={ROUTES.example[lang]}>{h.example}</a>
         </div>
         <p class="facts">
-          {/* Lines break only between facts; the dot in front of the first fact of a line is cut
-              off (site.css), so no line starts with one. */}
           <span class="facts-row">
             {d.latest
               ? <a class="fact" href={ROUTES.changelog[lang]}>{fill(h.version, { v: d.latest.version })}</a>
@@ -102,7 +99,7 @@ const app = await softwareApplication(lang, d, {
         {features.map((f, i) => (
           <div class="feature">
             <div class="feature-text">
-              <h3><span class="pos" aria-hidden="true">{i + 1}</span>{f.title}</h3>
+              <h3>{f.title}</h3>
               <p>{f.text}</p>
             </div>
             <figure>

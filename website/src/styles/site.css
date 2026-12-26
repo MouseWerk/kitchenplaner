@@ -403,13 +403,6 @@ figcaption {
   margin-bottom: var(--sp-7);
 }
 
-.eyebrow {
-  color: var(--text-muted);
-  font-size: var(--fs-sm);
-  font-weight: var(--fw-medium);
-  letter-spacing: var(--ls-eyebrow);
-}
-
 /* Hero: a faint drawing grid behind the headline, like the plan in the app. */
 
 .hero {
@@ -436,16 +429,12 @@ figcaption {
   color: var(--text-muted);
   font-size: var(--fs-sm);
   line-height: 1.9;
-  /* The row starts one separator further left; clipping hides the separator in front of the
-     first fact of every line. The small margin keeps the focus ring of the first link visible. */
-  overflow: clip;
-  overflow-clip-margin: var(--sp-1);
 }
 
 .facts-row {
   display: flex;
   flex-wrap: wrap;
-  margin-left: calc(-1 * var(--sp-5));
+  column-gap: var(--sp-5);
 }
 
 .facts a {
@@ -454,14 +443,6 @@ figcaption {
 
 .facts .fact {
   white-space: nowrap;
-}
-
-.facts .fact::before {
-  content: "·" / "";
-  display: inline-block;
-  width: var(--sp-5);
-  text-align: center;
-  color: var(--text-faint);
 }
 
 /* From 1200 px the hero's text and screenshot stand side by side, so the app is in the first
@@ -482,23 +463,6 @@ figcaption {
   .hero-grid h1 {
     font-size: var(--fs-h1-split);
   }
-}
-
-/* Position bubbles, as on the drawings: a number in a neutral circle. */
-
-.pos {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  flex: none;
-  width: 28px;
-  height: 28px;
-  border: 1px solid var(--border-strong);
-  border-radius: var(--r-pill);
-  color: var(--text-muted);
-  font-size: var(--fs-sm);
-  font-weight: var(--fw-semibold);
-  font-variant-numeric: tabular-nums;
 }
 
 /* Audience */
